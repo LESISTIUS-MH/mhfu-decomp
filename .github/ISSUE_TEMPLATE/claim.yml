@@ -1,0 +1,30 @@
+name: Claim Unit or Function
+description: Claim a function or translation unit so nobody duplicates your work.
+title: "[Claim] "
+labels: ["claim"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check open issues first to make sure nobody has already claimed this unit or function.
+        Also post `Claiming: <name> (#<issue>)` in the game's `#*-decomp` channel on Discord (https://discord.gg/cnmgaar4v).
+        Inactive claims with no draft PR or update after **7 days** may be reassigned.
+  - type: input
+    id: target
+    attributes:
+      label: Unit / Function Name
+      placeholder: e.g. sFlagChecker__checkFlag or game/flag/sFlagChecker
+    validations:
+      required: true
+  - type: input
+    id: address
+    attributes:
+      label: Address Range (hex)
+      placeholder: e.g. 0x00B00458..0x00B00480
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes / Progress (optional)
+      placeholder: Any findings, blockers, or draft PR link.
