@@ -1,0 +1,63 @@
+{
+  "version": "mhfu_us",
+  "game": "Monster Hunter Freedom Unite (PSP, USA)",
+  "title_id": "ULUS-10391",
+  "arch": "mips",
+  "endian": "little",
+  "elf_flags": "0x10A23001",
+  "entry": "0x08906A54",
+  "elf_size": 1910332,
+  "elf_sha256": "3070954e2dc88fd0b0836c0c1dc526531aca4a213b0f18806e324963efb514f4",
+  "sections": {
+    ".text": {
+      "vaddr": "0x08804000",
+      "file_offset": "0x000025B4",
+      "size": "0x00109F58"
+    },
+    ".sceStub.text": {
+      "vaddr": "0x0890DF58",
+      "file_offset": "0x0010C50C",
+      "size": "0x00000880"
+    },
+    ".data": {
+      "vaddr": "0x0890FA18",
+      "file_offset": "0x0010DFCC",
+      "size": "0x000BC198"
+    }
+  },
+  "progress_categories": [
+    { "id": "main", "name": "Main (BOOT.BIN)" },
+    { "id": "ovl", "name": "Overlays (.ovl)" },
+    { "id": "sdk", "name": "PSP SDK" }
+  ],
+  "units": [
+    {
+      "name": "main/fn_08804000",
+      "category": "main",
+      "src": "src/main/fn_08804000.c",
+      "text_start": "0x08804000",
+      "text_end": "0x08804098"
+    },
+    {
+      "name": "main/fn_088044C8",
+      "category": "main",
+      "src": "src/main/fn_088044C8.c",
+      "text_start": "0x088044C8",
+      "text_end": "0x08804564"
+    },
+    {
+      "name": "main/fn_08804564",
+      "category": "main",
+      "src": "src/main/fn_08804564.c",
+      "text_start": "0x08804564",
+      "text_end": "0x088045C8"
+    },
+    {
+      "name": "main/fn_088045C8",
+      "category": "main",
+      "src": "src/main/fn_088045C8.c",
+      "text_start": "0x088045C8",
+      "text_end": "0x08804604"
+    }
+  ]
+}

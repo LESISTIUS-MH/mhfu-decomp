@@ -1,0 +1,7 @@
+# MHFU USA (ULUS-10391) — Verified Starter Symbol Table
+# Verified against BOOT.BIN SHA-256 3070954e2dc88fd0b0836c0c1dc526531aca4a213b0f18806e324963efb514f4
+
+fn_08804000 = .text:0x08804000; // type:function size:0x98
+fn_088044C8 = .text:0x088044C8; // type:function size:0x9C
+fn_08804564 = .text:0x08804564; // type:function size:0x64
+fn_088045C8 = .text:0x088045C8; // type:function size:0x3C

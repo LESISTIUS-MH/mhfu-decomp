@@ -1,0 +1,18 @@
+# Strictly ignore copyrighted game binaries, ISOs, and proprietary compilers
+orig/
+build/
+tools/objdiff-cli*
+*.iso
+*.cso
+*.bin
+*.BIN
+*.elf
+*.ELF
+*.o
+*.map
+*.pyc
+__pycache__/
+.venv/
+.vscode/
+.DS_Store
+Thumbs.db
