@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         Check open issues first to make sure nobody has already claimed this unit or function.
-        Also post `Claiming: <name> (#<issue>)` in the game's `#*-decomp` channel on Discord (https://discord.gg/cnmgaar4v).
+        Also post `Claiming: <name> (#<issue>)` in the game's `#*-decomp` channel on Discord (https://discord.gg/Qe9FjRCTgR).
         Inactive claims with no draft PR or update after **7 days** may be reassigned.
   - type: input
     id: target

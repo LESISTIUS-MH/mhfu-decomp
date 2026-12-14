@@ -1,6 +1,6 @@
 # mhfu-decomp
 
-[![Discord](https://img.shields.io/badge/Discord-Monster%20Hunter%20Decompilers-5865F2?logo=discord&logoColor=white)](https://discord.gg/cnmgaar4v)
+[![Discord](https://img.shields.io/badge/Discord-Monster%20Hunter%20Decompilers-5865F2?logo=discord&logoColor=white)](https://discord.gg/Qe9FjRCTgR)
 [![ByteMatch](https://img.shields.io/badge/ByteMatch-Progress-10b981)](https://bytematch.dev/LESISTIUS-MH/mhfu-decomp)
 
 An open-source, clean-room **matching C/C++ decompilation** project for **Monster Hunter Freedom Unite** on PlayStation Portable (PSP, USA `ULUS-10391`).
